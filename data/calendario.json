@@ -1,0 +1,1190 @@
+{
+  "title": "calendario-comercial-datas-comemorativas",
+  "year": 2027,
+  "checked": "2026-12-18",
+  "rules": [
+    {
+      "id": "oferta-vincula",
+      "name": {
+        "pt": "Oferta vincula",
+        "en": "An offer binds",
+        "es": "La oferta obliga"
+      },
+      "kind": "law",
+      "source": "CDC (Lei 8.078/1990)",
+      "ref": "arts. 30 e 35",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "requires": {
+        "pt": "Toda informação ou publicidade suficientemente precisa obriga o fornecedor e integra o contrato (art. 30). Se ele recusar cumprir a oferta, o consumidor escolhe entre exigir o cumprimento, aceitar produto equivalente ou desfazer o negócio com devolução do que pagou (art. 35).",
+        "en": "Any sufficiently precise information or advertising binds the supplier and becomes part of the contract (art. 30). If the supplier refuses to honor the offer, the consumer chooses between demanding it, accepting an equivalent product or cancelling with a refund (art. 35).",
+        "es": "Toda información o publicidad suficientemente precisa obliga al proveedor y forma parte del contrato (art. 30). Si se niega a cumplir la oferta, el consumidor elige entre exigir el cumplimiento, aceptar un producto equivalente o deshacer la compra con devolución de lo pagado (art. 35)."
+      }
+    },
+    {
+      "id": "informacao-clara",
+      "name": {
+        "pt": "Informação clara na oferta",
+        "en": "Clear information in the offer",
+        "es": "Información clara en la oferta"
+      },
+      "kind": "law",
+      "source": "CDC (Lei 8.078/1990)",
+      "ref": "arts. 6º, III, e 31",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "requires": {
+        "pt": "A oferta deve trazer informações corretas, claras, precisas, ostensivas e em língua portuguesa, com especificação de quantidade, características, qualidade e preço.",
+        "en": "The offer must give correct, clear, precise and prominent information in Portuguese, specifying quantity, characteristics, quality and price.",
+        "es": "La oferta debe dar información correcta, clara, precisa y destacada en portugués, con cantidad, características, calidad y precio."
+      }
+    },
+    {
+      "id": "publicidade-enganosa",
+      "name": {
+        "pt": "Publicidade enganosa, inclusive por omissão",
+        "en": "Misleading advertising, including by omission",
+        "es": "Publicidad engañosa, incluso por omisión"
+      },
+      "kind": "law",
+      "source": "CDC (Lei 8.078/1990)",
+      "ref": "art. 37, §1º e §3º",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "requires": {
+        "pt": "É proibida a publicidade capaz de induzir o consumidor em erro sobre preço, quantidade ou qualquer outro dado, inclusive quando deixa de informar dado essencial. Um desconto calculado sobre preço que nunca foi praticado cai aqui (leitura desta lista).",
+        "en": "Advertising that can mislead the consumer about price, quantity or any other fact is forbidden, including when it leaves out an essential fact. A discount calculated on a price that was never charged falls here (this list's reading).",
+        "es": "Se prohíbe la publicidad capaz de inducir a error sobre precio, cantidad o cualquier otro dato, incluso cuando omite un dato esencial. Un descuento calculado sobre un precio que nunca se cobró cae aquí (lectura de esta lista)."
+      }
+    },
+    {
+      "id": "limite-e-preco",
+      "name": {
+        "pt": "Limite por cliente e alta de preço",
+        "en": "Per-customer limits and price rises",
+        "es": "Límite por cliente y subida de precio"
+      },
+      "kind": "law",
+      "source": "CDC (Lei 8.078/1990)",
+      "ref": "art. 39, I e X",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "requires": {
+        "pt": "É prática abusiva limitar a quantidade por cliente sem justa causa (inciso I) e elevar o preço sem justa causa (inciso X). Estoque reduzido e limite por cliente devem estar na própria oferta (leitura desta lista, com o art. 2º, VI, do Decreto 7.962/2013).",
+        "en": "Limiting quantity per customer without just cause (item I) and raising prices without just cause (item X) are abusive practices. Limited stock and per-customer limits should be stated in the offer itself (this list's reading, with art. 2, VI, of Decree 7,962/2013).",
+        "es": "Es práctica abusiva limitar la cantidad por cliente sin justa causa (inciso I) y subir el precio sin justa causa (inciso X). Stock limitado y límite por cliente deben constar en la propia oferta (lectura de esta lista, con el art. 2, VI, del Decreto 7.962/2013)."
+      }
+    },
+    {
+      "id": "oferta-online",
+      "name": {
+        "pt": "Condições integrais da oferta online",
+        "en": "Full terms of an online offer",
+        "es": "Condiciones completas de la oferta en línea"
+      },
+      "kind": "law",
+      "source": "Decreto 7.962/2013",
+      "ref": "art. 2º, IV a VI",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "requires": {
+        "pt": "O site deve mostrar, em local de destaque, as despesas adicionais discriminadas no preço (como frete e seguro), as condições integrais da oferta (pagamento, disponibilidade, prazo de entrega) e informações claras sobre qualquer restrição à oferta.",
+        "en": "The website must show, prominently, any additional charges itemized in the price (such as shipping and insurance), the full terms of the offer (payment, availability, delivery time) and clear information on any restriction to the offer.",
+        "es": "El sitio debe mostrar, en lugar destacado, los gastos adicionales detallados en el precio (como envío y seguro), las condiciones completas de la oferta (pago, disponibilidad, plazo de entrega) e información clara sobre cualquier restricción."
+      }
+    },
+    {
+      "id": "arrependimento",
+      "name": {
+        "pt": "Direito de arrependimento",
+        "en": "Right of withdrawal",
+        "es": "Derecho de desistimiento"
+      },
+      "kind": "law",
+      "source": "CDC (Lei 8.078/1990)",
+      "ref": "art. 49",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "requires": {
+        "pt": "Na compra feita fora do estabelecimento (internet, telefone), o consumidor pode desistir em 7 dias, contados da assinatura ou do recebimento, com devolução dos valores pagos, atualizados. Vale também para produto comprado em promoção.",
+        "en": "When the purchase is made outside the store (online, by phone), the consumer may withdraw within 7 days of signing or receiving the product, with a refund of the amounts paid, adjusted for inflation. It also applies to products bought on sale.",
+        "es": "En la compra hecha fuera del establecimiento (internet, teléfono), el consumidor puede desistir en 7 días desde la firma o la recepción, con devolución de lo pagado, actualizado. También vale para productos comprados en promoción."
+      }
+    },
+    {
+      "id": "afixacao-de-preco",
+      "name": {
+        "pt": "Afixação de preço e descontos por pagamento",
+        "en": "Price display and payment-method discounts",
+        "es": "Exhibición de precios y descuentos por forma de pago"
+      },
+      "kind": "law",
+      "source": "Decreto 5.903/2006 e Lei 10.962/2004",
+      "ref": "Decreto 5.903, arts. 2º a 4º; Lei 10.962, arts. 5º e 5º-A",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/d5903.htm",
+      "requires": {
+        "pt": "O preço deve ser correto, claro, legível e visível, com o total à vista discriminado. Se houver dois preços para o mesmo item, o consumidor paga o menor (Lei 10.962, art. 5º). Desconto por prazo ou meio de pagamento deve ficar em local e formato visíveis (art. 5º-A, incluído pela Lei 13.455/2017). Nenhuma das duas normas trata de preço anterior ou de/por.",
+        "en": "The price must be correct, clear, legible and visible, with the cash total stated. If an item shows two prices, the consumer pays the lower one (Law 10,962, art. 5). Discounts for payment term or method must be shown in a visible place and format (art. 5-A, added by Law 13,455/2017). Neither norm deals with a previous price or was/now pricing.",
+        "es": "El precio debe ser correcto, claro, legible y visible, con el total al contado. Si un ítem tiene dos precios, el consumidor paga el menor (Ley 10.962, art. 5). El descuento por plazo o forma de pago debe estar en lugar y formato visibles (art. 5-A, incluido por la Ley 13.455/2017). Ninguna de las dos normas trata del precio anterior."
+      }
+    },
+    {
+      "id": "preco-anterior-conar",
+      "name": {
+        "pt": "Preço anterior comprovável (CONAR)",
+        "en": "Provable previous price (CONAR)",
+        "es": "Precio anterior comprobable (CONAR)"
+      },
+      "kind": "self",
+      "source": "CBAP, CONAR",
+      "ref": "art. 27, §3º, e Anexo F, item 2",
+      "url": "https://www.conar.org.br/codigos?section=codigo",
+      "requires": {
+        "pt": "Quem anuncia redução de preço deve poder comprová-la com anúncio ou documento que mostre o preço anterior (art. 27, §3º). No varejo, o anúncio deve mostrar o preço antigo e o novo, salvo quando a redução vier em percentual (Anexo F, item 2). É autorregulação, aplicada pelo Conselho de Ética do CONAR, não lei.",
+        "en": "Anyone who advertises a price cut must be able to prove it with an ad or document that shows the previous price (art. 27, §3). In retail, the ad must show both the old and the new price, unless the cut is given as a percentage (Annex F, item 2). This is self-regulation applied by CONAR's Ethics Council, not law.",
+        "es": "Quien anuncia una rebaja debe poder comprobarla con un anuncio o documento que muestre el precio anterior (art. 27, §3). En el comercio minorista, el anuncio debe mostrar el precio antiguo y el nuevo, salvo cuando la rebaja se expresa en porcentaje (Anexo F, ítem 2). Es autorregulación aplicada por el Consejo de Ética del CONAR, no ley."
+      }
+    },
+    {
+      "id": "sorteio-autorizacao",
+      "name": {
+        "pt": "Sorteio, vale-brinde e concurso com compra precisam de autorização",
+        "en": "Prize draws, gift vouchers and contests tied to a purchase need authorization",
+        "es": "Sorteos, vales de regalo y concursos con compra necesitan autorización"
+      },
+      "kind": "law",
+      "source": "Lei 5.768/1971 e Secretaria de Prêmios e Apostas (Ministério da Fazenda)",
+      "ref": "Lei 5.768, art. 1º; Portaria SEAE/ME 7.638/2022",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/promocao-comercial/promocao-comercial",
+      "requires": {
+        "pt": "A distribuição gratuita de prêmios por sorteio, vale-brinde ou concurso, como propaganda, depende de autorização prévia do Ministério da Fazenda. Hoje quem autoriza é a Secretaria de Prêmios e Apostas (SPA), pelo sistema SCPC, com pedido feito de 40 a 120 dias antes do início da promoção, segundo a página oficial da SPA. Sorteio decidido na semana da data não cabe no prazo.",
+        "en": "Giving away prizes through a draw, gift voucher or contest as advertising requires prior authorization from the Ministry of Finance. Today the Secretariat of Prizes and Betting (SPA) authorizes it through the SCPC system, and the request must be filed 40 to 120 days before the promotion starts, according to the SPA's official page. A draw decided in the week of the date does not fit the deadline.",
+        "es": "Distribuir premios gratis por sorteo, vale de regalo o concurso como publicidad requiere autorización previa del Ministerio de Hacienda. Hoy la otorga la Secretaría de Premios y Apuestas (SPA), por el sistema SCPC, con pedido hecho de 40 a 120 días antes del inicio de la promoción, según la página oficial de la SPA. Un sorteo decidido en la semana de la fecha no cabe en el plazo."
+      }
+    },
+    {
+      "id": "concurso-cultural",
+      "name": {
+        "pt": "Concurso exclusivamente cultural dispensa autorização",
+        "en": "Purely cultural contests need no authorization",
+        "es": "Concurso exclusivamente cultural no necesita autorización"
+      },
+      "kind": "law",
+      "source": "Lei 5.768/1971",
+      "ref": "art. 3º, II",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l5768.htm",
+      "requires": {
+        "pt": "Independe de autorização o prêmio dado pelo resultado de concurso exclusivamente cultural ou artístico. Se a participação depender de compra ou se o concurso estiver vinculado a produto, ele deixa de ser cultural e volta a exigir autorização (leitura desta lista, conforme a regulamentação da SPA).",
+        "en": "A prize given for the result of a purely cultural or artistic contest needs no authorization. If entry depends on a purchase or the contest is tied to a product, it is no longer cultural and needs authorization again (this list's reading, under SPA regulation).",
+        "es": "No necesita autorización el premio dado por el resultado de un concurso exclusivamente cultural o artístico. Si la participación depende de una compra o el concurso está vinculado a un producto, deja de ser cultural y vuelve a requerir autorización (lectura de esta lista, según la regulación de la SPA)."
+      }
+    },
+    {
+      "id": "sorteio-sem-autorizacao",
+      "name": {
+        "pt": "Promoção sem autorização tem multa",
+        "en": "Unauthorized promotions are fined",
+        "es": "La promoción sin autorización tiene multa"
+      },
+      "kind": "law",
+      "source": "Lei 5.768/1971",
+      "ref": "arts. 12 e 13 (redação da Lei 14.790/2023)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l5768.htm",
+      "requires": {
+        "pt": "As sanções podem ser aplicadas de forma alternativa ou cumulativa e incluem multa de até 100% da soma dos valores dos prêmios prometidos e advertência.",
+        "en": "Sanctions may be applied alone or together and include a fine of up to 100% of the total value of the prizes promised, and a warning.",
+        "es": "Las sanciones pueden aplicarse de forma alternativa o acumulativa e incluyen multa de hasta el 100% de la suma de los premios prometidos y advertencia."
+      }
+    },
+    {
+      "id": "crianca-cdc",
+      "name": {
+        "pt": "Publicidade que se aproveita da criança é abusiva",
+        "en": "Advertising that exploits children is abusive",
+        "es": "La publicidad que se aprovecha del niño es abusiva"
+      },
+      "kind": "law",
+      "source": "CDC (Lei 8.078/1990)",
+      "ref": "art. 37, §2º",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "requires": {
+        "pt": "É abusiva, entre outras, a publicidade que se aproveita da deficiência de julgamento e experiência da criança.",
+        "en": "Advertising that takes advantage of a child's lack of judgment and experience is abusive, among other cases.",
+        "es": "Es abusiva, entre otras, la publicidad que se aprovecha de la falta de juicio y experiencia del niño."
+      }
+    },
+    {
+      "id": "crianca-conanda",
+      "name": {
+        "pt": "Resolução 163 do Conanda",
+        "en": "Conanda Resolution 163",
+        "es": "Resolución 163 del Conanda"
+      },
+      "kind": "law",
+      "source": "Resolução Conanda 163/2014",
+      "ref": "art. 2º, I a IX",
+      "url": "https://www.gov.br/mdh/pt-br/acesso-a-informacao/participacao-social/conselho-nacional-dos-direitos-da-crianca-e-do-adolescente-conanda/resolucoes/resolucao-163-_publicidade-infantil.pdf",
+      "requires": {
+        "pt": "Considera abusivo dirigir publicidade e comunicação mercadológica à criança para persuadi-la a consumir, com recursos como linguagem infantil e excesso de cores, promoção com prêmios ou brindes colecionáveis com apelo infantil e promoção com competições ou jogos com apelo infantil. Inclui as promoções entre as ferramentas de comunicação mercadológica (art. 1º, §2º). A resolução se apoia no CDC e no ECA e não prevê sanção própria.",
+        "en": "It deems abusive any advertising or marketing communication aimed at children to persuade them to consume, using devices such as childish language and excessive colors, promotions with prizes or collectible gifts that appeal to children, and promotions with competitions or games that appeal to children. It counts promotions among marketing communication tools (art. 1, §2). The resolution rests on the Consumer Code and the Child and Adolescent Statute and sets no sanction of its own.",
+        "es": "Considera abusivo dirigir publicidad y comunicación comercial al niño para persuadirlo a consumir, con recursos como lenguaje infantil y exceso de colores, promociones con premios o regalos coleccionables con atractivo infantil y promociones con competencias o juegos con atractivo infantil. Incluye las promociones entre las herramientas de comunicación comercial (art. 1, §2). Se apoya en el CDC y en el ECA y no prevé sanción propia."
+      }
+    },
+    {
+      "id": "crianca-conar",
+      "name": {
+        "pt": "Crianças e jovens no código do CONAR",
+        "en": "Children and young people in CONAR's code",
+        "es": "Niños y jóvenes en el código del CONAR"
+      },
+      "kind": "self",
+      "source": "CBAP, CONAR",
+      "ref": "art. 37",
+      "url": "https://www.conar.org.br/codigos?section=codigo",
+      "requires": {
+        "pt": "Nenhum anúncio dirige apelo imperativo de consumo diretamente à criança. O código pede que o anúncio não constranja os pais a comprar, não use crianças como porta-vozes de apelo direto, não imponha superioridade pelo consumo e respeite a menor capacidade de discernimento. Para o código, criança é quem tem até 12 anos incompletos.",
+        "en": "No ad may address an imperative call to buy directly to a child. The code asks ads not to pressure parents into buying, not to use children as spokespeople for a direct appeal, not to suggest superiority through consumption, and to respect children's lower capacity for judgment. For the code, a child is anyone under 12.",
+        "es": "Ningún anuncio dirige una llamada imperativa de compra directamente al niño. El código pide que el anuncio no presione a los padres a comprar, no use niños como portavoces de una llamada directa, no imponga superioridad por el consumo y respete la menor capacidad de discernimiento. Para el código, niño es quien tiene menos de 12 años."
+      }
+    },
+    {
+      "id": "eca-digital",
+      "name": {
+        "pt": "ECA Digital: sem perfilamento de criança para anúncio",
+        "en": "Digital Child Statute: no profiling of children for ads",
+        "es": "ECA Digital: sin perfilado de niños para anuncios"
+      },
+      "kind": "law",
+      "source": "Lei 15.211/2025",
+      "ref": "arts. 22 e 26",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
+      "requires": {
+        "pt": "Em vigor desde 17 de março de 2026, veda o perfilamento para direcionar publicidade comercial a crianças e adolescentes (art. 22) e o uso de perfil comportamental para esse fim (art. 26). Campanha segmentada por interesse infantil em plataforma digital precisa respeitar esse limite (leitura desta lista).",
+        "en": "In force since 17 March 2026, it forbids profiling to target commercial advertising at children and adolescents (art. 22) and the use of behavioral profiles for that purpose (art. 26). Campaigns targeted by children's interests on digital platforms must respect this limit (this list's reading).",
+        "es": "Vigente desde el 17 de marzo de 2026, prohíbe el perfilado para dirigir publicidad comercial a niños y adolescentes (art. 22) y el uso de perfiles de comportamiento con ese fin (art. 26). Una campaña segmentada por intereses infantiles en plataformas digitales debe respetar ese límite (lectura de esta lista)."
+      }
+    },
+    {
+      "id": "dados-do-cadastro",
+      "name": {
+        "pt": "Dados do cadastro da promoção",
+        "en": "Personal data collected in a promotion",
+        "es": "Datos del registro de la promoción"
+      },
+      "kind": "law",
+      "source": "LGPD (Lei 13.709/2018)",
+      "ref": "arts. 6º, 7º, 9º e 14",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "requires": {
+        "pt": "A LGPD não tem artigo próprio para promoção. Valem as regras gerais: finalidade e necessidade (art. 6º), base legal (art. 7º), informação clara ao titular (art. 9º) e, para dados de criança, consentimento específico de pelo menos um dos pais ou responsável (art. 14).",
+        "en": "The LGPD has no article specific to promotions. The general rules apply: purpose and necessity (art. 6), a legal basis (art. 7), clear information to the data subject (art. 9) and, for children's data, specific consent from at least one parent or guardian (art. 14).",
+        "es": "La LGPD no tiene un artículo propio para promociones. Valen las reglas generales: finalidad y necesidad (art. 6), base legal (art. 7), información clara al titular (art. 9) y, para datos de niños, consentimiento específico de al menos uno de los padres o responsable (art. 14)."
+      }
+    },
+    {
+      "id": "orientacao-senacon",
+      "name": {
+        "pt": "Orientação da Senacon sobre descontos",
+        "en": "Senacon guidance on discounts",
+        "es": "Orientación de la Senacon sobre descuentos"
+      },
+      "kind": "guidance",
+      "source": "Senacon, Ministério da Justiça e Segurança Pública",
+      "ref": "notícia Black Friday e descontos enganosos",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/black-friday-saiba-como-identificar-descontos-enganosos",
+      "requires": {
+        "pt": "Não é norma. A Secretaria Nacional do Consumidor alerta para o aumento de preço antes do desconto (o dobro da metade), lembra que o prazo de entrega integra a oferta e que o arrependimento de 7 dias vale nas compras online.",
+        "en": "Not a norm. The National Consumer Secretariat warns against raising prices before a discount, reminds that the delivery time is part of the offer and that the 7-day withdrawal right applies to online purchases.",
+        "es": "No es norma. La Secretaría Nacional del Consumidor alerta contra subir el precio antes del descuento, recuerda que el plazo de entrega forma parte de la oferta y que el desistimiento de 7 días vale en compras en línea."
+      }
+    }
+  ],
+  "dates": [
+    {
+      "id": "ano-novo",
+      "name": {
+        "pt": "Ano-Novo",
+        "en": "New Year's Day",
+        "es": "Año Nuevo"
+      },
+      "kind": "fixed",
+      "calc": {
+        "type": "fixed",
+        "month": 1,
+        "day": 1
+      },
+      "date": "2027-01-01",
+      "basis": "law",
+      "holiday": "national",
+      "how": {
+        "pt": "Fixa, 1º de janeiro.",
+        "en": "Fixed, 1 January.",
+        "es": "Fija, 1 de enero."
+      },
+      "official": [
+        {
+          "title": "Lei 662/1949, art. 1º (redação da Lei 10.607/2002)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+        }
+      ],
+      "rules": [
+        "oferta-vincula",
+        "oferta-online",
+        "sorteio-autorizacao"
+      ],
+      "notes": [
+        {
+          "pt": "O Réveillon (31 de dezembro) não é feriado por lei; a véspera depende da portaria anual de pontos facultativos do governo federal, que vale só para o serviço público federal.",
+          "en": "New Year's Eve (31 December) is not a holiday by law; the eve depends on the federal government's yearly ordinance on optional days off, which binds only the federal civil service.",
+          "es": "La Nochevieja (31 de diciembre) no es feriado por ley; depende de la portaria anual de días opcionales del gobierno federal, que solo vale para el servicio público federal."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Liquidação de janeiro herda as regras de preço da Black Friday e do Natal: se o anúncio fala em redução, guarde a prova do preço anterior.",
+          "en": "January sales carry the same price rules as Black Friday and Christmas: if the ad claims a reduction, keep proof of the previous price.",
+          "es": "Las rebajas de enero tienen las mismas reglas de precio que Black Friday y Navidad: si el anuncio habla de rebaja, guarde la prueba del precio anterior."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "carnaval",
+      "name": {
+        "pt": "Carnaval",
+        "en": "Carnival",
+        "es": "Carnaval"
+      },
+      "kind": "movable",
+      "calc": {
+        "type": "easter",
+        "offset": -47
+      },
+      "date": "2027-02-09",
+      "basis": "religious",
+      "holiday": "optional",
+      "how": {
+        "pt": "Móvel: a terça-feira de Carnaval cai 47 dias antes da Páscoa (segunda, 48 dias antes; Quarta-feira de Cinzas, 46 dias antes).",
+        "en": "Movable: Carnival Tuesday falls 47 days before Easter (Monday 48 days before; Ash Wednesday 46 days before).",
+        "es": "Móvil: el martes de Carnaval cae 47 días antes de Pascua (el lunes, 48 días antes; el Miércoles de Ceniza, 46 días antes)."
+      },
+      "official": [],
+      "rules": [
+        "oferta-vincula",
+        "publicidade-enganosa",
+        "oferta-online"
+      ],
+      "notes": [
+        {
+          "pt": "Carnaval não está na Lei 662/1949 e não é feriado nacional. No serviço público federal costuma ser ponto facultativo, por portaria anual; a portaria de 2027 ainda não tinha saído na data da conferência. Muitos municípios e estados têm feriado próprio.",
+          "en": "Carnival is not in Law 662/1949 and is not a national holiday. In the federal civil service it is usually an optional day off, set by a yearly ordinance; the 2027 ordinance had not been published on the check date. Many cities and states have their own holiday.",
+          "es": "El Carnaval no está en la Ley 662/1949 y no es feriado nacional. En el servicio público federal suele ser día opcional, por portaria anual; la de 2027 aún no se había publicado en la fecha de verificación. Muchos municipios y estados tienen feriado propio."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Por ser móvel, o Carnaval muda de mês de um ano para outro (fevereiro ou março). Conteúdo sazonal com a data no título precisa ser revisado todo ano; o script deste repositório calcula a data de qualquer ano.",
+          "en": "Because it is movable, Carnival moves between February and March from year to year. Seasonal content with the date in the title must be reviewed every year; this repository's script computes the date for any year.",
+          "es": "Por ser móvil, el Carnaval cambia entre febrero y marzo según el año. El contenido estacional con la fecha en el título debe revisarse cada año; el script de este repositorio calcula la fecha de cualquier año."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "dia-da-mulher",
+      "name": {
+        "pt": "Dia Internacional da Mulher",
+        "en": "International Women's Day",
+        "es": "Día Internacional de la Mujer"
+      },
+      "kind": "fixed",
+      "calc": {
+        "type": "fixed",
+        "month": 3,
+        "day": 8
+      },
+      "date": "2027-03-08",
+      "basis": "law",
+      "holiday": "no",
+      "how": {
+        "pt": "Fixa, 8 de março.",
+        "en": "Fixed, 8 March.",
+        "es": "Fija, 8 de marzo."
+      },
+      "official": [
+        {
+          "title": "Lei 6.791/1980, art. 1º (redação da Lei 15.261/2025)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/1980-1988/l6791.htm"
+        },
+        {
+          "title": "Lei 15.261/2025, art. 3º",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15261.htm"
+        }
+      ],
+      "rules": [
+        "publicidade-enganosa",
+        "sorteio-autorizacao"
+      ],
+      "notes": [
+        {
+          "pt": "A Lei 15.261/2025 mudou a Lei 6.791/1980: o Dia Nacional da Mulher passou de 30 de abril para 8 de março, e o Dia Internacional da Mulher entrou no calendário nacional (art. 1º-A).",
+          "en": "Law 15,261/2025 amended Law 6,791/1980: National Women's Day moved from 30 April to 8 March, and International Women's Day entered the national calendar (art. 1-A).",
+          "es": "La Ley 15.261/2025 modificó la Ley 6.791/1980: el Día Nacional de la Mujer pasó del 30 de abril al 8 de marzo, y el Día Internacional de la Mujer entró en el calendario nacional (art. 1-A)."
+        },
+        {
+          "pt": "Data de reivindicação de direitos antes de ser data de venda. Peça que trate a data só como ocasião de desconto tende a ser lida como fora do tom (leitura desta lista).",
+          "en": "A date about women's rights before it is a sales date. A piece that treats it only as a discount occasion tends to be read as off-key (this list's reading).",
+          "es": "Es una fecha de reivindicación de derechos antes que de ventas. Una pieza que la trate solo como ocasión de descuento tiende a leerse como fuera de tono (lectura de esta lista)."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Conteúdo informativo (história da data, dados públicos com fonte) tende a ser mais útil que página de oferta nesta data.",
+          "en": "Informational content (the history of the date, public data with a source) tends to be more useful than an offer page on this date.",
+          "es": "El contenido informativo (historia de la fecha, datos públicos con fuente) tiende a ser más útil que una página de oferta en esta fecha."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "dia-do-consumidor",
+      "name": {
+        "pt": "Dia do Consumidor",
+        "en": "Consumer Day",
+        "es": "Día del Consumidor"
+      },
+      "kind": "fixed",
+      "calc": {
+        "type": "fixed",
+        "month": 3,
+        "day": 15
+      },
+      "date": "2027-03-15",
+      "basis": "law",
+      "holiday": "no",
+      "how": {
+        "pt": "Fixa, 15 de março.",
+        "en": "Fixed, 15 March.",
+        "es": "Fija, 15 de marzo."
+      },
+      "official": [
+        {
+          "title": "Lei 10.504/2002, art. 1º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10504.htm"
+        }
+      ],
+      "rules": [
+        "oferta-vincula",
+        "informacao-clara",
+        "publicidade-enganosa",
+        "limite-e-preco",
+        "oferta-online",
+        "arrependimento",
+        "afixacao-de-preco",
+        "preco-anterior-conar"
+      ],
+      "notes": [
+        {
+          "pt": "A Lei 10.504/2002 institui o Dia Nacional do Consumidor e manda os órgãos de defesa do consumidor promoverem eventos. A lei não cria nenhuma regra de desconto; a promoção segue o CDC.",
+          "en": "Law 10,504/2002 creates National Consumer Day and asks consumer protection bodies to hold events. The law creates no discount rule; promotions follow the Consumer Code.",
+          "es": "La Ley 10.504/2002 instituye el Día Nacional del Consumidor y encarga a los órganos de defensa del consumidor promover eventos. La ley no crea reglas de descuento; la promoción sigue el CDC."
+        },
+        {
+          "pt": "A Semana do Consumidor é costume do varejo, sem norma federal que a crie.",
+          "en": "Consumer Week is a retail custom, with no federal norm behind it.",
+          "es": "La Semana del Consumidor es costumbre del comercio, sin norma federal que la cree."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Página de oferta com URL sem ano (reaproveitada a cada edição) guarda os links e o histórico de um ano para o outro (leitura desta lista).",
+          "en": "An offer page with a URL without the year (reused every edition) keeps its links and history from one year to the next (this list's reading).",
+          "es": "Una página de oferta con URL sin año (reutilizada cada edición) conserva enlaces e historial de un año a otro (lectura de esta lista)."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "pascoa",
+      "name": {
+        "pt": "Páscoa",
+        "en": "Easter",
+        "es": "Pascua"
+      },
+      "kind": "movable",
+      "calc": {
+        "type": "easter",
+        "offset": 0
+      },
+      "date": "2027-03-28",
+      "basis": "religious",
+      "holiday": "no",
+      "how": {
+        "pt": "Móvel: primeiro domingo depois da primeira lua cheia eclesiástica em ou após 21 de março (cálculo gregoriano). Cai entre 22 de março e 25 de abril.",
+        "en": "Movable: the first Sunday after the first ecclesiastical full moon on or after 21 March (Gregorian computation). It falls between 22 March and 25 April.",
+        "es": "Móvil: el primer domingo después de la primera luna llena eclesiástica en o después del 21 de marzo (cálculo gregoriano). Cae entre el 22 de marzo y el 25 de abril."
+      },
+      "official": [
+        {
+          "title": "Lei 9.093/1995, art. 2º (Sexta-Feira da Paixão)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+        }
+      ],
+      "rules": [
+        "oferta-vincula",
+        "informacao-clara",
+        "publicidade-enganosa",
+        "oferta-online",
+        "sorteio-autorizacao",
+        "crianca-cdc",
+        "crianca-conanda",
+        "crianca-conar"
+      ],
+      "notes": [
+        {
+          "pt": "Domingo de Páscoa não é feriado nacional pela Lei 662/1949. A Sexta-Feira da Paixão (26 de março em 2027) é feriado religioso quando declarada em lei municipal, dentro do limite de quatro feriados religiosos por município (Lei 9.093/1995, art. 2º).",
+          "en": "Easter Sunday is not a national holiday under Law 662/1949. Good Friday (26 March in 2027) is a religious holiday where a municipal law declares it, within the limit of four religious holidays per city (Law 9,093/1995, art. 2).",
+          "es": "El Domingo de Pascua no es feriado nacional por la Ley 662/1949. El Viernes Santo (26 de marzo en 2027) es feriado religioso cuando lo declara una ley municipal, dentro del límite de cuatro feriados religiosos por municipio (Ley 9.093/1995, art. 2)."
+        },
+        {
+          "pt": "Chocolate com brinquedo ou brinde colecionável voltado à criança entra no rol de práticas que a Resolução 163 do Conanda considera abusivas quando a comunicação se dirige à criança.",
+          "en": "Chocolate with a toy or collectible gift aimed at children falls among the practices Conanda Resolution 163 deems abusive when the communication is aimed at the child.",
+          "es": "El chocolate con juguete o regalo coleccionable dirigido al niño entra en las prácticas que la Resolución 163 del Conanda considera abusivas cuando la comunicación se dirige al niño."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Em 2027 a Páscoa cai em março, mais cedo que em 2026 (5 de abril). O planejamento de conteúdo precisa começar antes do que no ano anterior.",
+          "en": "In 2027 Easter falls in March, earlier than in 2026 (5 April). Content planning has to start earlier than the year before.",
+          "es": "En 2027 la Pascua cae en marzo, antes que en 2026 (5 de abril). La planificación de contenido debe empezar antes que el año anterior."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "dia-das-maes",
+      "name": {
+        "pt": "Dia das Mães",
+        "en": "Mother's Day",
+        "es": "Día de la Madre"
+      },
+      "kind": "movable",
+      "calc": {
+        "type": "nth",
+        "month": 5,
+        "n": 2,
+        "weekday": 6
+      },
+      "date": "2027-05-09",
+      "basis": "law",
+      "holiday": "no",
+      "how": {
+        "pt": "Móvel: segundo domingo de maio.",
+        "en": "Movable: second Sunday of May.",
+        "es": "Móvil: segundo domingo de mayo."
+      },
+      "official": [
+        {
+          "title": "Decreto 21.366/1932",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d21366.htm"
+        }
+      ],
+      "rules": [
+        "oferta-vincula",
+        "informacao-clara",
+        "publicidade-enganosa",
+        "limite-e-preco",
+        "oferta-online",
+        "arrependimento",
+        "afixacao-de-preco",
+        "preco-anterior-conar",
+        "sorteio-autorizacao",
+        "concurso-cultural",
+        "sorteio-sem-autorizacao",
+        "dados-do-cadastro"
+      ],
+      "notes": [
+        {
+          "pt": "O Decreto 21.366/1932 consagra o segundo domingo de maio às mães. A página do Planalto não mostra revogação.",
+          "en": "Decree 21,366/1932 dedicates the second Sunday of May to mothers. The Planalto page shows no repeal.",
+          "es": "El Decreto 21.366/1932 consagra el segundo domingo de mayo a las madres. La página del Planalto no muestra derogación."
+        },
+        {
+          "pt": "Promessa de entrega até a data integra a oferta (CDC, art. 30). Prazo descumprido permite ao consumidor exigir o cumprimento ou desfazer a compra.",
+          "en": "A promise of delivery before the date is part of the offer (Consumer Code, art. 30). If the deadline is missed, the consumer may demand performance or cancel.",
+          "es": "La promesa de entrega antes de la fecha forma parte de la oferta (CDC, art. 30). Si no se cumple, el consumidor puede exigir el cumplimiento o deshacer la compra."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Sorteio de Dia das Mães precisa de autorização pedida com antecedência na SPA; a decisão de fazer sorteio entra no planejamento junto com a pauta de conteúdo, não na semana da data.",
+          "en": "A Mother's Day prize draw needs authorization requested in advance from the SPA; the decision to run a draw belongs in planning, together with the content plan, not in the week of the date.",
+          "es": "Un sorteo del Día de la Madre necesita autorización pedida con antelación a la SPA; la decisión de hacerlo entra en la planificación, junto con el contenido, no en la semana de la fecha."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "dia-dos-namorados",
+      "name": {
+        "pt": "Dia dos Namorados",
+        "en": "Brazilian Valentine's Day",
+        "es": "Día de los Enamorados (Brasil)"
+      },
+      "kind": "fixed",
+      "calc": {
+        "type": "fixed",
+        "month": 6,
+        "day": 12
+      },
+      "date": "2027-06-12",
+      "basis": "convention",
+      "holiday": "no",
+      "how": {
+        "pt": "Fixa, 12 de junho, véspera do dia de Santo Antônio. No Brasil não coincide com o 14 de fevereiro.",
+        "en": "Fixed, 12 June, the eve of Saint Anthony's day. In Brazil it is not on 14 February.",
+        "es": "Fija, 12 de junio, víspera del día de San Antonio. En Brasil no coincide con el 14 de febrero."
+      },
+      "official": [],
+      "rules": [
+        "oferta-vincula",
+        "publicidade-enganosa",
+        "oferta-online",
+        "arrependimento",
+        "preco-anterior-conar",
+        "sorteio-autorizacao",
+        "concurso-cultural"
+      ],
+      "notes": [
+        {
+          "pt": "Nenhuma norma federal cria a data; ela nasceu de campanha do comércio.",
+          "en": "No federal norm creates the date; it began as a retail campaign.",
+          "es": "Ninguna norma federal crea la fecha; nació de una campaña del comercio."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Para público de fora do Brasil, a data brasileira precisa ser explicada no texto (12 de junho, não 14 de fevereiro), senão o conteúdo em inglês ou espanhol compete com o Valentine's Day.",
+          "en": "For readers outside Brazil, the Brazilian date has to be explained in the text (12 June, not 14 February), or English and Spanish content competes with Valentine's Day.",
+          "es": "Para lectores fuera de Brasil, la fecha brasileña debe explicarse en el texto (12 de junio, no 14 de febrero), o el contenido en inglés o español compite con San Valentín."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "festas-juninas",
+      "name": {
+        "pt": "Festas juninas (São João)",
+        "en": "June festivals (Saint John)",
+        "es": "Fiestas juninas (San Juan)"
+      },
+      "kind": "fixed",
+      "calc": {
+        "type": "fixed",
+        "month": 6,
+        "day": 24
+      },
+      "date": "2027-06-24",
+      "basis": "religious",
+      "holiday": "no",
+      "how": {
+        "pt": "O dia de São João é fixo, 24 de junho; as festas ocupam o mês de junho e parte de julho.",
+        "en": "Saint John's day is fixed, 24 June; the festivals take up June and part of July.",
+        "es": "El día de San Juan es fijo, 24 de junio; las fiestas ocupan junio y parte de julio."
+      },
+      "official": [
+        {
+          "title": "Lei 14.555/2023, art. 1º",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/Lei/L14555.htm"
+        }
+      ],
+      "rules": [
+        "oferta-vincula",
+        "publicidade-enganosa",
+        "sorteio-autorizacao",
+        "concurso-cultural"
+      ],
+      "notes": [
+        {
+          "pt": "A Lei 14.555/2023 reconhece as festas e quadrilhas juninas como manifestação da cultura nacional, sem fixar data e sem criar feriado nacional. Há feriados estaduais e municipais no período.",
+          "en": "Law 14,555/2023 recognizes the June festivals and their square dances as part of national culture, without setting a date or creating a national holiday. Some states and cities have holidays in the period.",
+          "es": "La Ley 14.555/2023 reconoce las fiestas y cuadrillas juninas como manifestación de la cultura nacional, sin fijar fecha ni crear feriado nacional. Hay feriados estatales y municipales en el período."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "A busca por São João é regional. Página local com cidade e programação tende a ser mais útil que página nacional genérica (leitura desta lista).",
+          "en": "Searches for Saint John's festivals are regional. A local page with the city and the program tends to be more useful than a generic national page (this list's reading).",
+          "es": "La búsqueda de San Juan es regional. Una página local con ciudad y programación tiende a ser más útil que una página nacional genérica (lectura de esta lista)."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "dia-dos-avos",
+      "name": {
+        "pt": "Dia dos Avós",
+        "en": "Grandparents' Day",
+        "es": "Día de los Abuelos"
+      },
+      "kind": "fixed",
+      "calc": {
+        "type": "fixed",
+        "month": 7,
+        "day": 26
+      },
+      "date": "2027-07-26",
+      "basis": "religious",
+      "holiday": "no",
+      "how": {
+        "pt": "Fixa, 26 de julho, dia de São Joaquim e Sant'Ana no calendário católico.",
+        "en": "Fixed, 26 July, the feast of Saints Joachim and Anne in the Catholic calendar.",
+        "es": "Fija, 26 de julio, día de San Joaquín y Santa Ana en el calendario católico."
+      },
+      "official": [],
+      "rules": [
+        "oferta-vincula",
+        "publicidade-enganosa"
+      ],
+      "notes": [
+        {
+          "pt": "Nenhuma lei federal que institua a data foi encontrada.",
+          "en": "No federal law creating the date was found.",
+          "es": "No se encontró ley federal que cree la fecha."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Data menor no varejo, útil para conteúdo de relacionamento e para negócios com público mais velho.",
+          "en": "A minor retail date, useful for relationship content and for businesses with an older audience.",
+          "es": "Fecha menor en el comercio, útil para contenido de relación y para negocios con público mayor."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "dia-dos-pais",
+      "name": {
+        "pt": "Dia dos Pais",
+        "en": "Father's Day",
+        "es": "Día del Padre"
+      },
+      "kind": "movable",
+      "calc": {
+        "type": "nth",
+        "month": 8,
+        "n": 2,
+        "weekday": 6
+      },
+      "date": "2027-08-08",
+      "basis": "convention",
+      "holiday": "no",
+      "how": {
+        "pt": "Móvel: segundo domingo de agosto. Não coincide com o Father's Day dos Estados Unidos (terceiro domingo de junho).",
+        "en": "Movable: second Sunday of August. It does not match the US Father's Day (third Sunday of June).",
+        "es": "Móvil: segundo domingo de agosto. No coincide con el Father's Day de Estados Unidos (tercer domingo de junio)."
+      },
+      "official": [],
+      "rules": [
+        "oferta-vincula",
+        "informacao-clara",
+        "publicidade-enganosa",
+        "oferta-online",
+        "arrependimento",
+        "preco-anterior-conar",
+        "sorteio-autorizacao",
+        "concurso-cultural",
+        "dados-do-cadastro"
+      ],
+      "notes": [
+        {
+          "pt": "Nenhuma norma federal cria a data; o segundo domingo de agosto é convenção do comércio.",
+          "en": "No federal norm creates the date; the second Sunday of August is a retail convention.",
+          "es": "Ninguna norma federal crea la fecha; el segundo domingo de agosto es convención del comercio."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Como o Dia das Mães, a data muda de dia todo ano. Título com a data exata precisa de revisão anual; o script calcula os próximos anos.",
+          "en": "Like Mother's Day, the date changes every year. A title with the exact date needs a yearly review; the script computes the next years.",
+          "es": "Como el Día de la Madre, la fecha cambia cada año. Un título con la fecha exacta necesita revisión anual; el script calcula los próximos años."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "dia-do-cliente",
+      "name": {
+        "pt": "Dia do Cliente",
+        "en": "Customer Day",
+        "es": "Día del Cliente"
+      },
+      "kind": "fixed",
+      "calc": {
+        "type": "fixed",
+        "month": 9,
+        "day": 15
+      },
+      "date": "2027-09-15",
+      "basis": "convention",
+      "holiday": "no",
+      "how": {
+        "pt": "Fixa, 15 de setembro.",
+        "en": "Fixed, 15 September.",
+        "es": "Fija, 15 de septiembre."
+      },
+      "official": [
+        {
+          "title": "PL 5985/2019, Senado Federal (em tramitação)",
+          "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139804"
+        }
+      ],
+      "rules": [
+        "oferta-vincula",
+        "publicidade-enganosa",
+        "afixacao-de-preco",
+        "preco-anterior-conar"
+      ],
+      "notes": [
+        {
+          "pt": "Não há lei federal. O projeto que cria o Dia Nacional do Cliente em 15 de setembro (PL 5985/2019) ainda tramitava no Senado na data da conferência. Há leis estaduais e municipais, não conferidas nesta lista.",
+          "en": "There is no federal law. The bill creating National Customer Day on 15 September (PL 5985/2019) was still before the Senate on the check date. Some states and cities have their own laws, not checked in this list.",
+          "es": "No hay ley federal. El proyecto que crea el Día Nacional del Cliente el 15 de septiembre (PL 5985/2019) seguía en el Senado en la fecha de verificación. Hay leyes estatales y municipales, no verificadas en esta lista."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Data boa para pedir avaliação honesta a todos os clientes, sem oferecer desconto em troca da avaliação, que as políticas do Google não permitem.",
+          "en": "A good date to ask every customer for an honest review, without offering a discount in exchange, which Google's policies do not allow.",
+          "es": "Buena fecha para pedir una reseña honesta a todos los clientes, sin ofrecer descuento a cambio, lo que las políticas de Google no permiten."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "dia-das-criancas",
+      "name": {
+        "pt": "Dia das Crianças",
+        "en": "Children's Day",
+        "es": "Día del Niño"
+      },
+      "kind": "fixed",
+      "calc": {
+        "type": "fixed",
+        "month": 10,
+        "day": 12
+      },
+      "date": "2027-10-12",
+      "basis": "law",
+      "holiday": "national",
+      "how": {
+        "pt": "Fixa, 12 de outubro, mesmo dia do feriado de Nossa Senhora Aparecida.",
+        "en": "Fixed, 12 October, the same day as the Our Lady of Aparecida holiday.",
+        "es": "Fija, 12 de octubre, el mismo día del feriado de Nuestra Señora Aparecida."
+      },
+      "official": [
+        {
+          "title": "Decreto 4.867/1924",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/1920-1929/decreto-4867-5-novembro-1924-566474-publicacaooriginal-90038-pl.html"
+        },
+        {
+          "title": "Lei 6.802/1980 (feriado de Nossa Senhora Aparecida)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+        },
+        {
+          "title": "Lei 15.261/2025, art. 2º (Dia Nacional das Meninas)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15261.htm"
+        }
+      ],
+      "rules": [
+        "oferta-vincula",
+        "informacao-clara",
+        "publicidade-enganosa",
+        "oferta-online",
+        "arrependimento",
+        "preco-anterior-conar",
+        "sorteio-autorizacao",
+        "crianca-cdc",
+        "crianca-conanda",
+        "crianca-conar",
+        "eca-digital",
+        "dados-do-cadastro"
+      ],
+      "notes": [
+        {
+          "pt": "O Decreto 4.867/1924 institui a festa da criança em 12 de outubro. O feriado nacional do dia vem da Lei 6.802/1980 (Nossa Senhora Aparecida), não do Dia das Crianças.",
+          "en": "Decree 4,867/1924 creates the children's festival on 12 October. The national holiday on that day comes from Law 6,802/1980 (Our Lady of Aparecida), not from Children's Day.",
+          "es": "El Decreto 4.867/1924 instituye la fiesta del niño el 12 de octubre. El feriado nacional de ese día viene de la Ley 6.802/1980 (Nuestra Señora Aparecida), no del Día del Niño."
+        },
+        {
+          "pt": "É a data em que mais regras se somam: CDC (art. 37, §2º), Resolução 163 do Conanda, art. 37 do código do CONAR e, nas plataformas digitais, a vedação de perfilamento do ECA Digital.",
+          "en": "This is the date where the most rules add up: the Consumer Code (art. 37, §2), Conanda Resolution 163, art. 37 of CONAR's code and, on digital platforms, the profiling ban of the Digital Child Statute.",
+          "es": "Es la fecha en que más reglas se suman: CDC (art. 37, §2), Resolución 163 del Conanda, art. 37 del código del CONAR y, en plataformas digitales, la prohibición de perfilado del ECA Digital."
+        },
+        {
+          "pt": "A Lei 15.261/2025 instituiu o Dia Nacional das Meninas em 11 de outubro, véspera do Dia das Crianças.",
+          "en": "Law 15,261/2025 created National Girls' Day on 11 October, the eve of Children's Day.",
+          "es": "La Ley 15.261/2025 instituyó el Día Nacional de las Niñas el 11 de octubre, víspera del Día del Niño."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Escreva para quem compra (pais, avós, responsáveis), não para a criança: nada de pedir que a criança peça o produto.",
+          "en": "Write for the buyer (parents, grandparents, guardians), not for the child: never ask the child to ask for the product.",
+          "es": "Escriba para quien compra (padres, abuelos, responsables), no para el niño: nunca pida que el niño pida el producto."
+        },
+        {
+          "pt": "Sorteio ou concurso com cadastro de criança soma duas exigências: autorização da SPA e consentimento de um dos pais para os dados (LGPD, art. 14).",
+          "en": "A draw or contest that collects children's data adds up two requirements: SPA authorization and consent from a parent for the data (LGPD, art. 14).",
+          "es": "Un sorteo o concurso con registro de niños suma dos exigencias: autorización de la SPA y consentimiento de uno de los padres para los datos (LGPD, art. 14)."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "black-friday",
+      "name": {
+        "pt": "Black Friday",
+        "en": "Black Friday",
+        "es": "Black Friday"
+      },
+      "kind": "movable",
+      "calc": {
+        "type": "nth",
+        "month": 11,
+        "n": 4,
+        "weekday": 3,
+        "offset": 1
+      },
+      "date": "2027-11-26",
+      "basis": "convention",
+      "holiday": "no",
+      "how": {
+        "pt": "Móvel: sexta-feira seguinte ao Dia de Ação de Graças dos Estados Unidos (quarta quinta-feira de novembro). Cai entre 23 e 29 de novembro.",
+        "en": "Movable: the Friday after US Thanksgiving (fourth Thursday of November). It falls between 23 and 29 November.",
+        "es": "Móvil: el viernes siguiente al Día de Acción de Gracias de Estados Unidos (cuarto jueves de noviembre). Cae entre el 23 y el 29 de noviembre."
+      },
+      "official": [
+        {
+          "title": "Senacon, Black Friday: como identificar descontos enganosos",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/black-friday-saiba-como-identificar-descontos-enganosos"
+        },
+        {
+          "title": "Senacon, cartilha Black Friday nas compras on-line (2026)",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-lanca-cartilha-com-orientacoes-para-compras-seguras-na-black-friday"
+        }
+      ],
+      "rules": [
+        "oferta-vincula",
+        "informacao-clara",
+        "publicidade-enganosa",
+        "limite-e-preco",
+        "oferta-online",
+        "arrependimento",
+        "afixacao-de-preco",
+        "preco-anterior-conar",
+        "orientacao-senacon"
+      ],
+      "notes": [
+        {
+          "pt": "Não há norma brasileira própria da Black Friday. Valem o CDC, o Decreto 7.962/2013 e as regras de preço; a Senacon publica orientações todo ano, que não são norma.",
+          "en": "Brazil has no norm specific to Black Friday. The Consumer Code, Decree 7,962/2013 and the price rules apply; Senacon publishes guidance every year, which is not a norm.",
+          "es": "No hay norma brasileña propia de la Black Friday. Valen el CDC, el Decreto 7.962/2013 y las reglas de precio; la Senacon publica orientaciones cada año, que no son norma."
+        },
+        {
+          "pt": "Não existe regra federal de preço anterior (de/por) em lei ou decreto. A prova do preço anterior é exigência do código do CONAR; na lei, o desconto falso cai na publicidade enganosa do CDC.",
+          "en": "There is no federal previous-price (was/now) rule in any law or decree. Proof of the previous price is a requirement of CONAR's code; under the law, a fake discount is misleading advertising under the Consumer Code.",
+          "es": "No existe regla federal de precio anterior (antes/ahora) en ley o decreto. La prueba del precio anterior es exigencia del código del CONAR; en la ley, el descuento falso es publicidad engañosa del CDC."
+        },
+        {
+          "pt": "Em 2027, o feriado nacional de 20 de novembro (Lei 14.759/2023) cai em um sábado, na semana anterior à Black Friday.",
+          "en": "In 2027 the 20 November national holiday (Law 14,759/2023) falls on a Saturday, the week before Black Friday.",
+          "es": "En 2027 el feriado nacional del 20 de noviembre (Ley 14.759/2023) cae en sábado, la semana anterior a la Black Friday."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Guarde registro datado do preço praticado antes da campanha (página, nota fiscal ou captura) para cada item anunciado com redução.",
+          "en": "Keep a dated record of the price charged before the campaign (page, invoice or screenshot) for each item advertised with a reduction.",
+          "es": "Guarde un registro con fecha del precio cobrado antes de la campaña (página, factura o captura) para cada ítem anunciado con rebaja."
+        },
+        {
+          "pt": "Contador regressivo e aviso de últimas unidades precisam ser verdadeiros; a cartilha da Senacon de 2026 alerta o consumidor sobre os dois.",
+          "en": "Countdown timers and last-units notices must be true; Senacon's 2026 guide warns consumers about both.",
+          "es": "El contador regresivo y el aviso de últimas unidades deben ser verdaderos; la cartilla de la Senacon de 2026 alerta al consumidor sobre ambos."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "cyber-monday",
+      "name": {
+        "pt": "Cyber Monday",
+        "en": "Cyber Monday",
+        "es": "Cyber Monday"
+      },
+      "kind": "movable",
+      "calc": {
+        "type": "nth",
+        "month": 11,
+        "n": 4,
+        "weekday": 3,
+        "offset": 4
+      },
+      "date": "2027-11-29",
+      "basis": "convention",
+      "holiday": "no",
+      "how": {
+        "pt": "Móvel: segunda-feira seguinte à Black Friday.",
+        "en": "Movable: the Monday after Black Friday.",
+        "es": "Móvil: el lunes siguiente a la Black Friday."
+      },
+      "official": [],
+      "rules": [
+        "oferta-vincula",
+        "publicidade-enganosa",
+        "oferta-online",
+        "arrependimento",
+        "preco-anterior-conar"
+      ],
+      "notes": [
+        {
+          "pt": "Convenção do comércio eletrônico, sem norma brasileira. Valem as mesmas regras da Black Friday.",
+          "en": "An e-commerce convention, with no Brazilian norm. The same rules as Black Friday apply.",
+          "es": "Convención del comercio electrónico, sin norma brasileña. Valen las mismas reglas de la Black Friday."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Se a oferta da Black Friday for prorrogada, o prazo novo precisa aparecer na página; prazo anunciado e não cumprido é oferta descumprida.",
+          "en": "If the Black Friday offer is extended, the new deadline has to appear on the page; an announced deadline that is not kept is a broken offer.",
+          "es": "Si la oferta de la Black Friday se prorroga, el nuevo plazo debe aparecer en la página; un plazo anunciado y no cumplido es oferta incumplida."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "natal",
+      "name": {
+        "pt": "Natal",
+        "en": "Christmas",
+        "es": "Navidad"
+      },
+      "kind": "fixed",
+      "calc": {
+        "type": "fixed",
+        "month": 12,
+        "day": 25
+      },
+      "date": "2027-12-25",
+      "basis": "law",
+      "holiday": "national",
+      "how": {
+        "pt": "Fixa, 25 de dezembro.",
+        "en": "Fixed, 25 December.",
+        "es": "Fija, 25 de diciembre."
+      },
+      "official": [
+        {
+          "title": "Lei 662/1949, art. 1º (redação da Lei 10.607/2002)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+        }
+      ],
+      "rules": [
+        "oferta-vincula",
+        "informacao-clara",
+        "publicidade-enganosa",
+        "limite-e-preco",
+        "oferta-online",
+        "arrependimento",
+        "afixacao-de-preco",
+        "preco-anterior-conar",
+        "sorteio-autorizacao",
+        "concurso-cultural",
+        "sorteio-sem-autorizacao",
+        "crianca-cdc",
+        "crianca-conanda",
+        "crianca-conar",
+        "eca-digital",
+        "dados-do-cadastro"
+      ],
+      "notes": [
+        {
+          "pt": "Feriado nacional pela Lei 662/1949. A véspera (24 de dezembro) não é feriado por lei.",
+          "en": "A national holiday under Law 662/1949. Christmas Eve (24 December) is not a holiday by law.",
+          "es": "Feriado nacional por la Ley 662/1949. La víspera (24 de diciembre) no es feriado por ley."
+        },
+        {
+          "pt": "Prazo de entrega prometido para antes do Natal integra a oferta; a orientação da Senacon lembra que o prazo de entrega faz parte do que foi ofertado.",
+          "en": "A delivery date promised before Christmas is part of the offer; Senacon's guidance recalls that the delivery time is part of what was offered.",
+          "es": "El plazo de entrega prometido antes de Navidad forma parte de la oferta; la orientación de la Senacon recuerda que el plazo de entrega integra lo ofertado."
+        }
+      ],
+      "seo_notes": [
+        {
+          "pt": "Brinquedo é a categoria em que a publicidade infantil pesa mais no Natal: as regras do Dia das Crianças valem também aqui.",
+          "en": "Toys are the category where the rules on advertising to children weigh most at Christmas: the Children's Day rules apply here too.",
+          "es": "El juguete es la categoría en la que más pesan las reglas de publicidad infantil en Navidad: las reglas del Día del Niño también valen aquí."
+        },
+        {
+          "pt": "Página de presentes com data-limite de entrega por região, atualizada na própria página, responde à dúvida mais comum da época e evita oferta descumprida (leitura desta lista).",
+          "en": "A gift page with the delivery cut-off date by region, updated on the page itself, answers the most common question of the season and avoids a broken offer (this list's reading).",
+          "es": "Una página de regalos con la fecha límite de entrega por región, actualizada en la propia página, responde a la duda más común de la época y evita la oferta incumplida (lectura de esta lista)."
+        }
+      ],
+      "checked": "2026-12-18"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Semana do Brasil",
+      "reason": {
+        "pt": "Campanha do governo federal de 2019 a 2022 com página no gov.br, sem norma que a institua. Fica fora por não ter regra nem data fixada.",
+        "en": "A federal government campaign from 2019 to 2022 with a page on gov.br, with no norm creating it. Left out because it has no rule and no set date.",
+        "es": "Campaña del gobierno federal de 2019 a 2022 con página en gov.br, sin norma que la instituya. Queda fuera por no tener regla ni fecha fijada."
+      }
+    },
+    {
+      "name": "Dia do Cliente como lei federal",
+      "reason": {
+        "pt": "Guias citam o 15 de setembro como data oficial. O PL 5985/2019 ainda tramitava no Senado na conferência; a data está na lista como convenção.",
+        "en": "Guides present 15 September as an official date. Bill PL 5985/2019 was still before the Senate on the check date; the date is in the list as a convention.",
+        "es": "Las guías citan el 15 de septiembre como fecha oficial. El PL 5985/2019 seguía en el Senado en la verificación; la fecha está en la lista como convención."
+      }
+    },
+    {
+      "name": "Dia dos Pais oficializado por decreto",
+      "reason": {
+        "pt": "Uma reportagem atribui a oficialização a um decreto; nenhum decreto foi encontrado no Planalto nem na Câmara. A data está na lista como convenção.",
+        "en": "One news report says a decree made the date official; no decree was found on the Planalto or Chamber of Deputies sites. The date is in the list as a convention.",
+        "es": "Un reportaje atribuye la oficialización a un decreto; no se encontró ningún decreto en el Planalto ni en la Cámara. La fecha está en la lista como convención."
+      }
+    },
+    {
+      "name": "Regra federal de preço anterior (de/por)",
+      "reason": {
+        "pt": "Procurada no Decreto 5.903/2006, na Lei 10.962/2004 e na Lei 13.455/2017, que não tratam do assunto. Não foi encontrada norma federal específica; a exigência de prova do preço anterior está no código do CONAR.",
+        "en": "Looked for in Decree 5,903/2006, Law 10,962/2004 and Law 13,455/2017, which do not deal with it. No specific federal norm was found; the requirement to prove the previous price is in CONAR's code.",
+        "es": "Buscada en el Decreto 5.903/2006, la Ley 10.962/2004 y la Ley 13.455/2017, que no tratan el tema. No se encontró norma federal específica; la exigencia de prueba del precio anterior está en el código del CONAR."
+      }
+    },
+    {
+      "name": "Portaria de feriados e pontos facultativos de 2027",
+      "reason": {
+        "pt": "Ainda não publicada pelo Ministério da Gestão na data da conferência (a de 2026 saiu no fim de dezembro de 2025). Os pontos facultativos de Carnaval e véspera de fim de ano ficam sem confirmação para 2027.",
+        "en": "Not yet published by the Ministry of Management on the check date (the 2026 one came out at the end of December 2025). Optional days off for Carnival and year-end eves remain unconfirmed for 2027.",
+        "es": "Aún no publicada por el Ministerio de Gestión en la fecha de verificación (la de 2026 salió a fines de diciembre de 2025). Los días opcionales de Carnaval y vísperas de fin de año quedan sin confirmar para 2027."
+      }
+    },
+    {
+      "name": "Dia do Professor (Decreto 52.682/1963)",
+      "reason": {
+        "pt": "O decreto declara o 15 de outubro feriado escolar, e a página do Planalto não confirma se segue em vigor. A data tem pouco uso no varejo e ficou fora desta versão.",
+        "en": "The decree declares 15 October a school holiday, and the Planalto page does not confirm whether it is still in force. The date has little retail use and was left out of this version.",
+        "es": "El decreto declara el 15 de octubre feriado escolar, y la página del Planalto no confirma si sigue vigente. La fecha tiene poco uso comercial y quedó fuera de esta versión."
+      }
+    },
+    {
+      "name": "Volumes de busca por data",
+      "reason": {
+        "pt": "Nenhum volume de busca foi publicado: não há fonte pública, oficial e datada com esse número por data no Brasil. Número de ferramenta privada não entra.",
+        "en": "No search volume was published: there is no public, official and dated source with that number per date in Brazil. Numbers from private tools are not included.",
+        "es": "No se publicó volumen de búsqueda: no hay fuente pública, oficial y con fecha con ese número por fecha en Brasil. No se incluyen números de herramientas privadas."
+      }
+    }
+  ]
+}

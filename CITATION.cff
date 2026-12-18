@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
+type: dataset
+title: "calendario-comercial-datas-comemorativas: calendário comercial brasileiro 2027 com as regras de cada data (Dia do Consumidor, Páscoa, Dia das Mães, Dia dos Namorados, Dia dos Pais, Dia das Crianças, Black Friday, Natal) e o que a lei e o CONAR exigem das promoções"
+abstract: "Brazilian commercial calendar with the rules behind each date: fixed or movable rule and how to calculate it, the 2027 date computed by a script and checked, the federal norm or convention behind the date, national holidays, and what the Consumer Protection Code, the e-commerce decree, price display rules, Law 5,768/1971 on prize promotions (SPA, Ministry of Finance), CONAR's code, Conanda Resolution 163, the Digital Child Statute and the LGPD require from promotions, with practical notes for content and SEO, official links, CSV, JSON and an iCalendar file. Not legal advice. Curated by Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/calendario-comercial-datas-comemorativas"
+url: "https://lucasferraz.com"
+keywords:
+  - calendario-comercial
+  - datas-comemorativas
+  - datas-sazonais
+  - black-friday
+  - dia-das-maes
+  - dia-das-criancas
+  - promocao-comercial
+  - codigo-de-defesa-do-consumidor
+  - conar
+  - publicidade-infantil
+  - retail-calendar
+  - e-commerce
+  - seo
+  - generative-engine-optimization
+  - geo
+  - brazil
+  - dataset
+  - awesome-list

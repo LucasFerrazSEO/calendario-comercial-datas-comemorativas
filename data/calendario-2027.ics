@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//LucasFerrazSEO//calendario-comercial-datas-comemorativas//PT-BR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Calendário comercial 2027
+BEGIN:VEVENT
+UID:ano-novo-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Ano-Novo
+DESCRIPTION:Fixa\, 1º de janeiro. Fonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/l0662.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carnaval
+DESCRIPTION:Móvel: a terça-feira de Carnaval cai 47 dias antes da Páscoa
+  (segunda\, 48 dias antes\; Quarta-feira de Cinzas\, 46 dias antes).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-da-mulher-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Dia Internacional da Mulher
+DESCRIPTION:Fixa\, 8 de março. Fonte: https://www.planalto.gov.br/ccivil_0
+ 3/leis/1980-1988/l6791.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-do-consumidor-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Dia do Consumidor
+DESCRIPTION:Fixa\, 15 de março. Fonte: https://www.planalto.gov.br/ccivil_
+ 03/leis/2002/l10504.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pascoa-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Páscoa
+DESCRIPTION:Móvel: primeiro domingo depois da primeira lua cheia eclesiás
+ tica em ou após 21 de março (cálculo gregoriano). Cai entre 22 de març
+ o e 25 de abril. Fonte: https://www.planalto.gov.br/ccivil_03/leis/l9093.h
+ tm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-das-maes-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Dia das Mães
+DESCRIPTION:Móvel: segundo domingo de maio. Fonte: https://www.planalto.go
+ v.br/ccivil_03/decreto/1930-1949/d21366.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-dos-namorados-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Dia dos Namorados
+DESCRIPTION:Fixa\, 12 de junho\, véspera do dia de Santo Antônio. No Bras
+ il não coincide com o 14 de fevereiro.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festas-juninas-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Festas juninas (São João)
+DESCRIPTION:O dia de São João é fixo\, 24 de junho\; as festas ocupam o 
+ mês de junho e parte de julho. Fonte: https://www.planalto.gov.br/ccivil_
+ 03/_ato2023-2026/2023/Lei/L14555.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-dos-avos-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Dia dos Avós
+DESCRIPTION:Fixa\, 26 de julho\, dia de São Joaquim e Sant'Ana no calendá
+ rio católico.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-dos-pais-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Dia dos Pais
+DESCRIPTION:Móvel: segundo domingo de agosto. Não coincide com o Father's
+  Day dos Estados Unidos (terceiro domingo de junho).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-do-cliente-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Dia do Cliente
+DESCRIPTION:Fixa\, 15 de setembro. Fonte: https://www25.senado.leg.br/web/a
+ tividade/materias/-/materia/139804
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-das-criancas-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Dia das Crianças
+DESCRIPTION:Fixa\, 12 de outubro\, mesmo dia do feriado de Nossa Senhora Ap
+ arecida. Fonte: https://www2.camara.leg.br/legin/fed/decret/1920-1929/decr
+ eto-4867-5-novembro-1924-566474-publicacaooriginal-90038-pl.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:black-friday-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Black Friday
+DESCRIPTION:Móvel: sexta-feira seguinte ao Dia de Ação de Graças dos Es
+ tados Unidos (quarta quinta-feira de novembro). Cai entre 23 e 29 de novem
+ bro. Fonte: https://www.gov.br/mj/pt-br/assuntos/noticias/black-friday-sai
+ ba-como-identificar-descontos-enganosos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyber-monday-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Cyber Monday
+DESCRIPTION:Móvel: segunda-feira seguinte à Black Friday.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:natal-2027@calendario-comercial-datas-comemorativas
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Natal
+DESCRIPTION:Fixa\, 25 de dezembro. Fonte: https://www.planalto.gov.br/ccivi
+ l_03/leis/l0662.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
