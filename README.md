@@ -13,7 +13,7 @@ checked, whether the date comes from a federal norm or from commercial
 custom, what the law and self-regulation require from a promotion on that
 date, practical notes for content and SEO, and the official link.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 > **This is not legal advice.** It is a summary of the norms, written to
 > help marketing work stay inside them. Read the norm itself before
@@ -32,7 +32,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | Google Search, Google Ads, Google Business Profile, Instagram, AI Overviews, AI Mode, ChatGPT, Gemini |
 | Limitations | Norms change and courts interpret them; the script computes dates, it does not know about holidays decreed later. Not legal advice. See [Limitations](#limitations) |
 | License | Content CC BY 4.0, code MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`), stable ids such as `dia-das-maes` or `black-friday` |
 
 ## Contents

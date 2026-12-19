@@ -14,7 +14,7 @@ federal o de la costumbre comercial, lo que la ley y la autorregulación
 exigen a una promoción en esa fecha, notas prácticas para contenido y
 SEO, y el enlace oficial.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
 
 > **Esto no es asesoría jurídica.** Es un resumen de las normas, escrito
 > para ayudar a que el trabajo de marketing se mantenga dentro de ellas.
@@ -33,7 +33,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Google Search, Google Ads, Perfil de Empresa de Google, Instagram, AI Overviews, AI Mode, ChatGPT, Gemini |
 | Limitaciones | Las normas cambian y los tribunales las interpretan; el script calcula fechas, pero no conoce feriados decretados después. No es asesoría jurídica. Vea [Limitaciones](#limitaciones) |
 | Licencia | Contenido CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con un negocio en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`), ids estables como `dia-das-maes` o `black-friday` |
 
 ## Contenido
